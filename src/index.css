@@ -1,0 +1,131 @@
+/* KoinX Tax Loss Harvesting Design System */
+
+:root {
+  /* Colors */
+  --primary-blue: #0052FE;
+  --primary-blue-hover: #0045D8;
+  --bg-main: #F4F6F9;
+  --bg-card: #FFFFFF;
+  --bg-table-header: #F8FAFC;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --border-light: #E2E8F0;
+  
+  /* Status Colors */
+  --success-green: #10B981;
+  --success-bg: #ECFDF5;
+  --error-red: #EF4444;
+  --error-bg: #FEF2F2;
+  --info-blue: #EFF6FF;
+  --info-border: #BFDBFE;
+  --info-text: #1E3A8A;
+  
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-heading: 'Outfit', 'Inter', sans-serif;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-premium: 0 20px 25px -5px rgba(0, 82, 254, 0.03), 0 10px 10px -5px rgba(0, 82, 254, 0.01);
+  
+  /* Animation */
+  --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Premium Dark Theme Variable Overrides */
+body.dark-theme {
+  --bg-main: #0B0F19; /* Dark deep space navy */
+  --bg-card: #151D30; /* Sleek navy card */
+  --bg-table-header: #1E293B; /* Slate table header background */
+  --text-primary: #F8FAFC; /* Clear bright white text */
+  --text-secondary: #94A3B8; /* Slate light grey secondary text */
+  --text-muted: #64748B; /* Dark slate muted text */
+  --border-light: #2D3748; /* Slate grey light border */
+  
+  /* Status Colors */
+  --success-green: #10B981;
+  --success-bg: rgba(16, 185, 129, 0.08);
+  --error-red: #EF4444;
+  --error-bg: rgba(239, 68, 68, 0.08);
+  --info-blue: rgba(59, 130, 246, 0.08);
+  --info-border: #1E293B;
+  --info-text: #60A5FA;
+  
+  /* Beveled Shadows for dark mode */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.25), 0 2px 4px -1px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.35), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+}
+
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+a {
+  color: var(--primary-blue);
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Base Utility Classes */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+}
